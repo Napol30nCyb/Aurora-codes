@@ -1,2 +1,2 @@
 # Aurora-codes
-my first python starting project as a beginner
+A Group of my first python projects
